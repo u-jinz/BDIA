@@ -1,0 +1,10 @@
+geomFilter=POINT(x y)
+data=LT_C_ADSIDO_INFO
+request=GetFeature
+key= 1F4DD7A0-28BF-3F43-8D92-337E5E26EAE5
+
+예) 
+https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_ADSIDO_INFO&key=1F4DD7A0-28BF-3F43-8D92-337E5E26EAE5&geomFilter=BOX(minx,miny,maxx,maxy)
+
+
+https://api.vworld.kr/req/data?service=data&request=GetFeature&data=LT_C_ADSIDO_INFO&key=1F4DD7A0-28BF-3F43-8D92-337E5E26EAE5&attrFilter=ctprvn_cd:=:11
