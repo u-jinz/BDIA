@@ -1,0 +1,4 @@
+1. 전체데이터 기준(결측치는 제거된) p-value(유의미한 값) matrix
+2. 이상치 제거 후 matrix
+3. 1+2 matrix
+4. one-hot encoding 적용(1/2/3 실행 matrix)
